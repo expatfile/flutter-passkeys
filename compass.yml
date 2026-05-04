@@ -1,0 +1,16 @@
+name: flutter-passkeys
+id: ari:cloud:compass:0446f4ee-dd15-495c-b8a3-baeffe105c8a:component/ccf2b05a-6317-4110-b317-13883f1363c3/50ea092c-74ac-4512-b8f6-4d0e331763a3
+description: Easily provide passkey authentication based on FIDO2 / WebAuthn for Flutter apps (iOS & Android) via a dedicated Flutter package
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/expatfile/flutter-passkeys
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
